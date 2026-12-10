@@ -1249,7 +1249,7 @@ export const figures = [
       'dile que no'
     ]
   },
-   {
+  {
     id: 78,
     name: 'pirinola',
     family: 'enchufla',
@@ -1270,6 +1270,60 @@ export const figures = [
       'la pasas para atrás con tu mano izquierda como si te rodeara (de izquierda a derecha)',
       'en tiempo 3 la exhibes con mano derecha y la coronas (tiempo 7)',
       'dile que no',
+    ]
+  },
+  {
+    id: 79,
+    name: 'mermelada',
+    family: 'enchufla',
+    difficulty: 3,
+    tags: ['new'],
+    relatedIds: [],
+    steps: [
+      'enchulfas doble (una vez)',
+      'haces randem subiendo tu mano derecha y poniendola enfrente de ella sobre su hombro izquierdo',
+      'la vascilas y te vascilas',
+      'haces unos pasos complicados (me dio flojera describir cada uno)',
+    ]
+  },
+  {
+    id: 80,
+    name: 'la ola brava',
+    family: 'enchufla',
+    difficulty: 4,
+    tags: ['new'],
+    relatedIds: [],
+    steps: [
+      'Enchufla (en tiempo 6 cambias mano)',
+      'Haces como que enchuflas de nuevo pero la detienes del hombro',
+      'Haces un dile que sí con doble giro para terminar coronandola',
+      'pides mano izquierda con tu mano izquierda',
+      'Exhibes y sombrero',
+      'Bajas mano izquierda, luego mano derecha',
+      'le dices que no pero la detienes de la espalda',
+      'haces un semi-changuereo (porque no teminan de espaldas)',
+      'la coronas',
+      'dile que no',
+    ]
+  },
+  {
+    id: 81,
+    name: 'hechizo',
+    family: 'dile que sí',
+    difficulty: 5,
+    tags: ['new'],
+    relatedIds: [],
+    steps: [
+      'dile que a si a 2 manos (mano derecha hombre empieza hombro izquierdo mujer, o sea solo álzado tantito)',
+      'la mandas a rodeo a 2 manos con escuadra (cuando esté a tu derecha es tiempo 7)',
+      'Gancho de hombre brazo izquierdo en tiempo 3',
+      'Quitas gancho y Randem (en 5,6,7) levantando brazo derecho (quedarás mirando hacía adentro de la rueda)',
+      'Coca cola 2 manos, terminando en gancho de mujer',
+      'Coca mentira a 2 manos que regresa a escuadra',
+      'Llévala a rodeo como en azucar mascavada',
+      'Suelta mano izquierda',
+      'Coca-cola un brazo en gancho q ue terminas girando a la chica y bajas un poco tu mano para agarrarla del brazo y terminar viendo a la rueda',
+      'La vascilas y te vascilas',
     ]
   }
 ];
