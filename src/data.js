@@ -1329,8 +1329,8 @@ export const figures = [
   {
     id: 82,
     name: 'roberto complicado',
-    family: 'dile que sí',
-    difficulty: 5,
+    family: 'enchufla',
+    difficulty: 3,
     tags: ['new'],
     relatedIds: [],
     steps: [
