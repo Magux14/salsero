@@ -1325,5 +1325,15 @@ export const figures = [
       'Coca-cola un brazo en gancho q ue terminas girando a la chica y bajas un poco tu mano para agarrarla del brazo y terminar viendo a la rueda',
       'La vascilas y te vascilas',
     ]
+  },
+  {
+    id: 82,
+    name: 'roberto complicado',
+    family: 'dile que sí',
+    difficulty: 5,
+    tags: ['new'],
+    relatedIds: [],
+    steps: [
+    ]
   }
 ];
